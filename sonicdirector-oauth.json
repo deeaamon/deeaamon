@@ -1,5 +1,5 @@
 {
-  "client_id": "https://raw.githubusercontent.com/deeaamon/deeaamon/main/sonicdirector-oauth.json",
+  "client_id": "https://cdn.jsdelivr.net/gh/deeaamon/deeaamon@main/sonicdirector-oauth.json",
   "client_name": "SonicDirector",
   "redirect_uris": [
     "http://127.0.0.1:8765/callback"
